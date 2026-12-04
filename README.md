@@ -1,3 +1,24 @@
+> [!WARNING]
+>
+> HomeHub is no longer being developed. Its successor is Hoomly, a standalone app available on the iOS App Store and Google Play.
+> For now, Hoomly is only available in Belgium. I will extend this to worldwide on the next app update.
+>
+>What's new in Hoomly
+> - Native mobile apps. Built with Flutter, so it feels the same on iOS and Android.
+> - Self-hostable backend. Run the server yourself and keep your data under your control.
+> - Hosted option. If you'd rather not run your own server, you can use the backend I host in the EU.
+>
+>Hoomly is under active development. The server backend in particular is still evolving, so expect rough edges, breaking changes and incomplete documentation while it matures. Feedback and bug reports are welcome.
+>
+>What this means for HomeHub
+> - HomeHub will receive no further updates or fixes.
+> - Existing installs will keep working for now, but I recommend moving to Hoomly or creating your own fork of this repository. 
+> - The repository will be archived once the migration period ends.
+> 
+>
+> (https://github.com/ThomasRooyakkers/Hoomly)
+
+
 # HomeHub
 
 > A self-hosted household management dashboard for invoices, shopping, meals, maintenance, calendars, documents, contacts, inventory, plants, and household tasks.
